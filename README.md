@@ -1,0 +1,2 @@
+# Zephyr-nRF5340dk-learning
+记录基于nRF5340dk开发板来学习zephyrRTOS的过程
