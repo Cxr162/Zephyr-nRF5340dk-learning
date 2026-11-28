@@ -1,2 +1,3 @@
 # Zephyr-nRF5340dk-learning
 记录基于nRF5340dk开发板来学习zephyrRTOS的过程
+第一次学习维护github上的仓库
