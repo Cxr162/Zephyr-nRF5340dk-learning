@@ -4,7 +4,7 @@
 
 设备树：描述硬件，是一种树状结构
 
-![DTS样例](images\deviceTree.png)
+![DTS样例](../images/deviceTree.png)
 
 绑定：yaml文件
 
