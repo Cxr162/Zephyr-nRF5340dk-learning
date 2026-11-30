@@ -4,7 +4,7 @@
 
 设备树：描述硬件，是一种树状结构
 
-![DTS样例](C:\Users\cherry\Desktop\RTOS-Learning\Zephyr-nRF5340dk-learning\images\deviceTree.png)
+![DTS样例](images\deviceTree.png)
 
 绑定：yaml文件
 
