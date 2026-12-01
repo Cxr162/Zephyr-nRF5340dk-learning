@@ -27,7 +27,7 @@ void button_pressed(const struct device *dev, struct gpio_callback *cb, uint32_t
         {
             gpio_pin_toggle_dt(&led);
             led_status = !led_status;
-            printf("Button pressed! LED state: %s\n", led_status ? "ON" : "OFF");
+            //printf("Button pressed! LED state: %s\n", led_status ? "ON" : "OFF");
         }//定义回调函数
 
 int main(void)

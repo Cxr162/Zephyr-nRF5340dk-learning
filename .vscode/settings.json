@@ -3,6 +3,8 @@
     "nrf-connect.applications": [
         "${workspaceFolder}\\labs\\1_e2",
         "${workspaceFolder}\\labs\\2_e1",
-        "${workspaceFolder}\\labs\\2_e2"
+        "${workspaceFolder}\\labs\\2_e2",
+        "${workspaceFolder}\\labs\\3_e1",
+        "${workspaceFolder}\\labs\\3_e2"
     ]
 }
