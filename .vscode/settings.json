@@ -1,5 +1,5 @@
 {
-    "cmake.sourceDirectory": "C:/Users/cherry/Desktop/RTOS-Learning/Zephyr-nRF5340dk-learning/labs/1_e2",
+    "cmake.sourceDirectory": "C:/Users/cherry/Desktop/RTOS-Learning/Zephyr-nRF5340dk-learning/labs/3_e1",
     "nrf-connect.applications": [
         "${workspaceFolder}\\labs\\1_e2",
         "${workspaceFolder}\\labs\\2_e1",
