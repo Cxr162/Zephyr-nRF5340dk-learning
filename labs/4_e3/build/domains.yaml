@@ -1,0 +1,7 @@
+default: 4_e3
+build_dir: C:/Users/cherry/Desktop/RTOS-Learning/RTOS_Projects/4_e3/build
+domains:
+  - name: 4_e3
+    build_dir: C:/Users/cherry/Desktop/RTOS-Learning/RTOS_Projects/4_e3/build/4_e3
+flash_order:
+  - 4_e3

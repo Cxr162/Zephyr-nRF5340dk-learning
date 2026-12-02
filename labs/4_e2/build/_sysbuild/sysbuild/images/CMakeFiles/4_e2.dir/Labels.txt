@@ -1,0 +1,13 @@
+# Target labels
+ 4_e2
+# Source files and their labels
+C:/Users/cherry/Desktop/RTOS-Learning/RTOS_Projects/4_e2/build/_sysbuild/sysbuild/images/CMakeFiles/4_e2
+C:/Users/cherry/Desktop/RTOS-Learning/RTOS_Projects/4_e2/build/_sysbuild/sysbuild/images/CMakeFiles/4_e2.rule
+C:/Users/cherry/Desktop/RTOS-Learning/RTOS_Projects/4_e2/build/_sysbuild/sysbuild/images/CMakeFiles/4_e2-complete.rule
+C:/Users/cherry/Desktop/RTOS-Learning/RTOS_Projects/4_e2/build/_sysbuild/sysbuild/images/4_e2-prefix/src/4_e2-stamp/4_e2-build.rule
+C:/Users/cherry/Desktop/RTOS-Learning/RTOS_Projects/4_e2/build/_sysbuild/sysbuild/images/4_e2-prefix/src/4_e2-stamp/4_e2-configure.rule
+C:/Users/cherry/Desktop/RTOS-Learning/RTOS_Projects/4_e2/build/_sysbuild/sysbuild/images/4_e2-prefix/src/4_e2-stamp/4_e2-download.rule
+C:/Users/cherry/Desktop/RTOS-Learning/RTOS_Projects/4_e2/build/_sysbuild/sysbuild/images/4_e2-prefix/src/4_e2-stamp/4_e2-install.rule
+C:/Users/cherry/Desktop/RTOS-Learning/RTOS_Projects/4_e2/build/_sysbuild/sysbuild/images/4_e2-prefix/src/4_e2-stamp/4_e2-mkdir.rule
+C:/Users/cherry/Desktop/RTOS-Learning/RTOS_Projects/4_e2/build/_sysbuild/sysbuild/images/4_e2-prefix/src/4_e2-stamp/4_e2-patch.rule
+C:/Users/cherry/Desktop/RTOS-Learning/RTOS_Projects/4_e2/build/_sysbuild/sysbuild/images/4_e2-prefix/src/4_e2-stamp/4_e2-update.rule
