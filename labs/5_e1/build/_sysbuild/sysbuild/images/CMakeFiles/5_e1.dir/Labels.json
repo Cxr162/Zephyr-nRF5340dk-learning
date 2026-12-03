@@ -1,0 +1,43 @@
+{
+	"sources" : 
+	[
+		{
+			"file" : "C:/Users/cherry/Desktop/RTOS-Learning/RTOS_Projects/5_e1/build/_sysbuild/sysbuild/images/CMakeFiles/5_e1"
+		},
+		{
+			"file" : "C:/Users/cherry/Desktop/RTOS-Learning/RTOS_Projects/5_e1/build/_sysbuild/sysbuild/images/CMakeFiles/5_e1.rule"
+		},
+		{
+			"file" : "C:/Users/cherry/Desktop/RTOS-Learning/RTOS_Projects/5_e1/build/_sysbuild/sysbuild/images/CMakeFiles/5_e1-complete.rule"
+		},
+		{
+			"file" : "C:/Users/cherry/Desktop/RTOS-Learning/RTOS_Projects/5_e1/build/_sysbuild/sysbuild/images/5_e1-prefix/src/5_e1-stamp/5_e1-build.rule"
+		},
+		{
+			"file" : "C:/Users/cherry/Desktop/RTOS-Learning/RTOS_Projects/5_e1/build/_sysbuild/sysbuild/images/5_e1-prefix/src/5_e1-stamp/5_e1-configure.rule"
+		},
+		{
+			"file" : "C:/Users/cherry/Desktop/RTOS-Learning/RTOS_Projects/5_e1/build/_sysbuild/sysbuild/images/5_e1-prefix/src/5_e1-stamp/5_e1-download.rule"
+		},
+		{
+			"file" : "C:/Users/cherry/Desktop/RTOS-Learning/RTOS_Projects/5_e1/build/_sysbuild/sysbuild/images/5_e1-prefix/src/5_e1-stamp/5_e1-install.rule"
+		},
+		{
+			"file" : "C:/Users/cherry/Desktop/RTOS-Learning/RTOS_Projects/5_e1/build/_sysbuild/sysbuild/images/5_e1-prefix/src/5_e1-stamp/5_e1-mkdir.rule"
+		},
+		{
+			"file" : "C:/Users/cherry/Desktop/RTOS-Learning/RTOS_Projects/5_e1/build/_sysbuild/sysbuild/images/5_e1-prefix/src/5_e1-stamp/5_e1-patch.rule"
+		},
+		{
+			"file" : "C:/Users/cherry/Desktop/RTOS-Learning/RTOS_Projects/5_e1/build/_sysbuild/sysbuild/images/5_e1-prefix/src/5_e1-stamp/5_e1-update.rule"
+		}
+	],
+	"target" : 
+	{
+		"labels" : 
+		[
+			"5_e1"
+		],
+		"name" : "5_e1"
+	}
+}

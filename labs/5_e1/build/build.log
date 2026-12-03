@@ -1,0 +1,246 @@
+2026-12-02T23:28:58.118Z west build --build-dir c:/Users/cherry/Desktop/RTOS-Learning/RTOS_Projects/5_e1/build c:/Users/cherry/Desktop/RTOS-Learning/RTOS_Projects/5_e1
+2026-12-02T23:28:59.478Z [0/3] Performing build step for '5_e1'
+2026-12-02T23:28:59.931Z [0/1] Re-running CMake...
+2026-12-02T23:29:00.007Z -- Application: C:/Users/cherry/Desktop/RTOS-Learning/RTOS_Projects/5_e1
+2026-12-02T23:29:00.007Z -- CMake version: 4.2.1
+2026-12-02T23:29:00.171Z -- Cache files will be written to: C:/ncs/v3.4.1/zephyr/.cache
+2026-12-02T23:29:00.191Z -- Zephyr version: 4.4.2 (C:/ncs/v3.4.1/zephyr)
+2026-12-02T23:29:00.376Z -- Found west (found suitable version "1.5.0", minimum required is "0.14.0")
+2026-12-02T23:29:02.945Z -- Board: nrf5340dk, qualifiers: nrf5340/cpuapp
+2026-12-02T23:29:04.517Z -- Found host-tools: zephyr 1.0.1 (C:/ncs/toolchains/4f5b6ad6dd/opt/zephyr-sdk)
+2026-12-02T23:29:04.517Z -- Found toolchain: zephyr 1.0.1 (C:/ncs/toolchains/4f5b6ad6dd/opt/zephyr-sdk)
+2026-12-02T23:29:04.860Z -- Found BOARD.dts: C:/ncs/v3.4.1/zephyr/boards/nordic/nrf5340dk/nrf5340dk_nrf5340_cpuapp.dts
+2026-12-02T23:29:05.760Z -- Generated zephyr.dts: C:/Users/cherry/Desktop/RTOS-Learning/RTOS_Projects/5_e1/build/5_e1/zephyr/zephyr.dts
+2026-12-02T23:29:05.760Z -- Generated pickled edt: C:/Users/cherry/Desktop/RTOS-Learning/RTOS_Projects/5_e1/build/5_e1/zephyr/edt.pickle
+2026-12-02T23:29:05.877Z -- Generated devicetree_generated.h: C:/Users/cherry/Desktop/RTOS-Learning/RTOS_Projects/5_e1/build/5_e1/zephyr/include/generated/zephyr/devicetree_generated.h
+2026-12-02T23:29:10.194Z Parsing C:/ncs/v3.4.1/zephyr/Kconfig
+2026-12-02T23:29:10.194Z Loaded configuration 'C:/Users/cherry/Desktop/RTOS-Learning/RTOS_Projects/5_e1/build/5_e1/zephyr/.config'
+2026-12-02T23:29:10.194Z Merged configuration 'C:/Users/cherry/Desktop/RTOS-Learning/RTOS_Projects/5_e1/build/5_e1/zephyr/.config.sysbuild'
+2026-12-02T23:29:10.194Z No change to configuration in 'C:/Users/cherry/Desktop/RTOS-Learning/RTOS_Projects/5_e1/build/5_e1/zephyr/.config'
+2026-12-02T23:29:10.194Z No change to Kconfig header in 'C:/Users/cherry/Desktop/RTOS-Learning/RTOS_Projects/5_e1/build/5_e1/zephyr/include/generated/zephyr/autoconf.h'
+2026-12-02T23:29:13.177Z -- Using ccache: C:/ncs/toolchains/4f5b6ad6dd/opt/bin/ccache.exe
+2026-12-02T23:29:13.341Z -- Found gen_kobject_list: C:/ncs/v3.4.1/zephyr/scripts/build/gen_kobject_list.py
+2026-12-02T23:29:13.647Z -- Configuring done (13.6s)
+2026-12-02T23:29:15.000Z -- Generating done (1.2s)
+2026-12-02T23:29:15.000Z -- Build files have been written to: C:/Users/cherry/Desktop/RTOS-Learning/RTOS_Projects/5_e1/build/5_e1
+2026-12-02T23:29:16.239Z [1/152] Generating misc/generated/syscalls.json, misc/generated/struct_tags.json
+2026-12-02T23:29:16.599Z [2/8] Generating linker_zephyr_pre0.cmd
+2026-12-02T23:29:17.066Z [3/8] Linking C executable zephyr\zephyr_pre0.elf; Logical command for additional byproducts on target: zephyr_pre0
+2026-12-02T23:29:17.425Z [4/8] Generating linker.cmd
+2026-12-02T23:29:17.761Z [5/8] Generating isr_tables.c, isr_tables_vt.ld, isr_tables_swi.ld
+2026-12-02T23:29:17.951Z [6/8] Building C object zephyr/CMakeFiles/zephyr_final.dir/isr_tables.c.obj
+2026-12-02T23:29:19.086Z [7/8] Linking C executable zephyr\zephyr.elf
+2026-12-02T23:29:19.086Z Memory region         Used Size  Region Size  %age Used
+2026-12-02T23:29:19.086Z            FLASH:       29476 B         1 MB      2.81%
+2026-12-02T23:29:19.086Z              RAM:        6528 B       448 KB      1.42%
+2026-12-02T23:29:19.086Z         IDT_LIST:           0 B        32 KB      0.00%
+2026-12-02T23:29:19.086Z Generating files from C:/Users/cherry/Desktop/RTOS-Learning/RTOS_Projects/5_e1/build/5_e1/zephyr/zephyr.elf for board: nrf5340dk/nrf5340/cpuapp
+2026-12-02T23:29:19.217Z [2/3] No install step for '5_e1'
+2026-12-02T23:29:19.441Z [3/3] Completed '5_e1'
+bject zephyr/CMakeFiles/zephyr.dir/lib/os/cbprintf_packaged.c.obj
+2026-12-02T23:22:11.025Z [11/167] Building C object zephyr/CMakeFiles/zephyr.dir/lib/os/clock.c.obj
+2026-12-02T23:22:11.063Z [12/167] Building C object zephyr/CMakeFiles/zephyr.dir/lib/os/printk.c.obj
+2026-12-02T23:22:11.131Z [13/167] Building C object zephyr/CMakeFiles/zephyr.dir/lib/os/sem.c.obj
+2026-12-02T23:22:11.219Z [14/167] Building C object zephyr/CMakeFiles/zephyr.dir/lib/os/thread_entry.c.obj
+2026-12-02T23:22:11.300Z [15/167] Building C object zephyr/CMakeFiles/zephyr.dir/lib/os/cbprintf_complete.c.obj
+2026-12-02T23:22:11.343Z [16/167] Building C object zephyr/CMakeFiles/zephyr.dir/lib/os/assert.c.obj
+2026-12-02T23:22:11.426Z [17/167] Building C object zephyr/CMakeFiles/zephyr.dir/lib/utils/dec.c.obj
+2026-12-02T23:22:11.500Z [18/167] Building C object zephyr/CMakeFiles/zephyr.dir/lib/utils/hex.c.obj
+2026-12-02T23:22:11.577Z [19/167] Building C object zephyr/CMakeFiles/zephyr.dir/lib/utils/rb.c.obj
+2026-12-02T23:22:11.653Z [20/167] Building C object zephyr/CMakeFiles/zephyr.dir/lib/utils/set.c.obj
+2026-12-02T23:22:11.728Z [21/167] Building C object zephyr/CMakeFiles/zephyr.dir/lib/utils/timeutil.c.obj
+2026-12-02T23:22:11.796Z [22/167] Building C object zephyr/CMakeFiles/zephyr.dir/lib/utils/bitarray.c.obj
+2026-12-02T23:22:11.863Z [23/167] Building C object zephyr/CMakeFiles/zephyr.dir/lib/utils/bitmask.c.obj
+2026-12-02T23:22:11.942Z [24/167] Building C object zephyr/CMakeFiles/zephyr.dir/lib/utils/getopt/getopt.c.obj
+2026-12-02T23:22:12.016Z [25/167] Building C object zephyr/CMakeFiles/zephyr.dir/lib/utils/getopt/getopt_common.c.obj
+2026-12-02T23:22:12.086Z [26/167] Building C object zephyr/CMakeFiles/zephyr.dir/lib/utils/onoff.c.obj
+2026-12-02T23:22:12.148Z [27/167] Building C object zephyr/CMakeFiles/zephyr.dir/lib/utils/notify.c.obj
+2026-12-02T23:22:12.209Z [28/167] Building C object zephyr/CMakeFiles/zephyr.dir/lib/utils/ring_buffer.c.obj
+2026-12-02T23:22:12.272Z [29/167] Building C object zephyr/CMakeFiles/zephyr.dir/lib/utils/last_section_id.c.obj
+2026-12-02T23:22:12.334Z [30/167] Building C object zephyr/CMakeFiles/zephyr.dir/misc/generated/configs.c.obj
+2026-12-02T23:22:12.401Z [31/167] Building C object zephyr/CMakeFiles/zephyr.dir/subsys/debug/thread_info.c.obj
+2026-12-02T23:22:12.466Z [32/167] Building C object zephyr/CMakeFiles/zephyr.dir/subsys/mem_mgmt/mem_attr.c.obj
+2026-12-02T23:22:12.525Z [33/167] Building C object zephyr/CMakeFiles/zephyr.dir/subsys/tracing/tracing_none.c.obj
+2026-12-02T23:22:12.588Z [34/167] Building C object zephyr/CMakeFiles/zephyr.dir/C_/ncs/v3.4.1/nrf/lib/boot_banner/banner.c.obj
+2026-12-02T23:22:12.655Z [35/167] Building C object zephyr/CMakeFiles/zephyr.dir/C_/ncs/v3.4.1/nrfxlib/crypto/nrf_cc312_platform/src/nrf_cc3xx_platform_abort_zephyr.c.obj
+2026-12-02T23:22:12.720Z [36/167] Building C object zephyr/CMakeFiles/zephyr.dir/C_/ncs/v3.4.1/nrfxlib/crypto/nrf_cc312_platform/src/nrf_cc3xx_platform_mutex_zephyr.c.obj
+2026-12-02T23:22:12.787Z [37/167] Generating linker_zephyr_pre0.cmd
+2026-12-02T23:22:12.857Z [38/167] Building C object zephyr/arch/common/CMakeFiles/arch__common.dir/sw_isr_common.c.obj
+2026-12-02T23:22:12.933Z [39/167] Building C object zephyr/arch/common/CMakeFiles/arch__common.dir/init.c.obj
+2026-12-02T23:22:12.996Z [40/167] Building C object zephyr/arch/common/CMakeFiles/arch__common.dir/xip.c.obj
+2026-12-02T23:22:13.060Z [41/167] Linking C static library zephyr\arch\common\libisr_tables.a
+2026-12-02T23:22:13.127Z [42/167] Building C object zephyr/arch/arch/arm/core/CMakeFiles/arch__arm__core.dir/fatal.c.obj
+2026-12-02T23:22:13.195Z [43/167] Building C object zephyr/arch/arch/arm/core/CMakeFiles/arch__arm__core.dir/nmi.c.obj
+2026-12-02T23:22:13.257Z [44/167] Building ASM object zephyr/arch/arch/arm/core/CMakeFiles/arch__arm__core.dir/nmi_on_reset.S.obj
+2026-12-02T23:22:13.326Z [45/167] Building C object zephyr/arch/arch/arm/core/CMakeFiles/arch__arm__core.dir/tls.c.obj
+2026-12-02T23:22:13.398Z [46/167] Building C object zephyr/arch/arch/arm/core/cortex_m/CMakeFiles/arch__arm__core__cortex_m.dir/fault.c.obj
+2026-12-02T23:22:13.473Z [47/167] Building ASM object zephyr/arch/arch/arm/core/cortex_m/CMakeFiles/arch__arm__core__cortex_m.dir/fault_s.S.obj
+2026-12-02T23:22:13.542Z [48/167] Building C object zephyr/arch/arch/arm/core/cortex_m/CMakeFiles/arch__arm__core__cortex_m.dir/fpu.c.obj
+2026-12-02T23:22:13.610Z [49/167] Building ASM object zephyr/arch/arch/arm/core/cortex_m/CMakeFiles/arch__arm__core__cortex_m.dir/reset.S.obj
+2026-12-02T23:22:13.677Z [50/167] Building C object zephyr/arch/arch/arm/core/cortex_m/CMakeFiles/arch__arm__core__cortex_m.dir/scb.c.obj
+2026-12-02T23:22:13.747Z [51/167] Building ASM object zephyr/arch/arch/arm/core/cortex_m/CMakeFiles/arch__arm__core__cortex_m.dir/vector_table.S.obj
+2026-12-02T23:22:13.820Z [52/167] Building ASM object zephyr/arch/arch/arm/core/cortex_m/CMakeFiles/arch__arm__core__cortex_m.dir/svc.S.obj
+2026-12-02T23:22:13.888Z [53/167] Building C object zephyr/arch/arch/arm/core/cortex_m/CMakeFiles/arch__arm__core__cortex_m.dir/irq_manage.c.obj
+2026-12-02T23:22:13.959Z [54/167] Building C object zephyr/arch/arch/arm/core/cortex_m/CMakeFiles/arch__arm__core__cortex_m.dir/prep_c.c.obj
+2026-12-02T23:22:14.024Z [55/167] Building C object zephyr/arch/arch/arm/core/cortex_m/CMakeFiles/arch__arm__core__cortex_m.dir/thread.c.obj
+2026-12-02T23:22:14.092Z [56/167] Building C object zephyr/arch/arch/arm/core/cortex_m/CMakeFiles/arch__arm__core__cortex_m.dir/cpu_idle.c.obj
+2026-12-02T23:22:14.159Z [57/167] Building C object zephyr/arch/arch/arm/core/cortex_m/CMakeFiles/arch__arm__core__cortex_m.dir/exc_exit.c.obj
+2026-12-02T23:22:14.223Z [58/167] Building C object zephyr/arch/arch/arm/core/cortex_m/CMakeFiles/arch__arm__core__cortex_m.dir/thread_abort.c.obj
+2026-12-02T23:22:14.287Z [59/167] Building ASM object zephyr/arch/arch/arm/core/cortex_m/CMakeFiles/arch__arm__core__cortex_m.dir/swap_helper.S.obj
+2026-12-02T23:22:14.347Z [60/167] Building C object zephyr/arch/arch/arm/core/cortex_m/CMakeFiles/arch__arm__core__cortex_m.dir/irq_init.c.obj
+2026-12-02T23:22:14.411Z [61/167] Building C object zephyr/arch/arch/arm/core/cortex_m/CMakeFiles/arch__arm__core__cortex_m.dir/isr_wrapper.c.obj
+2026-12-02T23:22:14.489Z [62/167] Building ASM object zephyr/arch/arch/arm/core/cortex_m/CMakeFiles/arch__arm__core__cortex_m.dir/__aeabi_read_tp.S.obj
+2026-12-02T23:22:14.563Z [63/167] Building C object zephyr/arch/arch/arm/core/cortex_m/cmse/CMakeFiles/arch__arm__core__cortex_m__cmse.dir/arm_core_cmse.c.obj
+2026-12-02T23:22:14.634Z [64/167] Building C object zephyr/arch/arch/arm/core/mpu/CMakeFiles/arch__arm__core__mpu.dir/arm_core_mpu.c.obj
+2026-12-02T23:22:14.700Z [65/167] Building C object zephyr/arch/arch/arm/core/mpu/CMakeFiles/arch__arm__core__mpu.dir/arm_mpu.c.obj
+2026-12-02T23:22:14.766Z [66/167] Building C object zephyr/arch/arch/arm/core/mpu/CMakeFiles/arch__arm__core__mpu.dir/arm_mpu_regions.c.obj
+2026-12-02T23:22:14.847Z [67/167] Building C object zephyr/lib/libc/picolibc/CMakeFiles/lib__libc__picolibc.dir/assert.c.obj
+2026-12-02T23:22:14.926Z [68/167] Building C object zephyr/lib/libc/picolibc/CMakeFiles/lib__libc__picolibc.dir/cbprintf.c.obj
+2026-12-02T23:22:15.000Z [69/167] Building C object zephyr/lib/libc/picolibc/CMakeFiles/lib__libc__picolibc.dir/chk_fail.c.obj
+2026-12-02T23:22:15.071Z [70/167] Building C object zephyr/lib/libc/picolibc/CMakeFiles/lib__libc__picolibc.dir/errno_wrap.c.obj
+2026-12-02T23:22:15.143Z [71/167] Building C object zephyr/lib/libc/picolibc/CMakeFiles/lib__libc__picolibc.dir/exit.c.obj
+2026-12-02T23:22:15.220Z [72/167] Building C object zephyr/lib/libc/picolibc/CMakeFiles/lib__libc__picolibc.dir/locks.c.obj
+2026-12-02T23:22:15.281Z [73/167] Building C object zephyr/lib/libc/picolibc/CMakeFiles/lib__libc__picolibc.dir/stdio.c.obj
+2026-12-02T23:22:15.347Z [74/167] Building C object zephyr/lib/libc/common/CMakeFiles/lib__libc__common.dir/source/stdlib/abort.c.obj
+2026-12-02T23:22:15.419Z [75/167] Building C object zephyr/lib/libc/common/CMakeFiles/lib__libc__common.dir/source/time/time.c.obj
+2026-12-02T23:22:15.504Z [76/167] Building C object zephyr/lib/libc/common/CMakeFiles/lib__libc__common.dir/source/stdlib/malloc.c.obj
+2026-12-02T23:22:15.584Z [77/167] Building C object zephyr/lib/posix/c_lib_ext/CMakeFiles/lib__posix__c_lib_ext.dir/fnmatch.c.obj
+2026-12-02T23:22:15.653Z [78/167] Building C object zephyr/lib/posix/c_lib_ext/CMakeFiles/lib__posix__c_lib_ext.dir/getentropy.c.obj
+2026-12-02T23:22:15.721Z [79/167] Building C object zephyr/lib/posix/c_lib_ext/CMakeFiles/lib__posix__c_lib_ext.dir/getopt_shim.c.obj
+2026-12-02T23:22:15.793Z [80/167] Building C object zephyr/soc/soc/nrf5340/CMakeFiles/soc__nordic.dir/validate_base_addresses.c.obj
+2026-12-02T23:22:15.863Z [81/167] Building C object zephyr/soc/soc/nrf5340/CMakeFiles/soc__nordic.dir/validate_binding_headers.c.obj
+2026-12-02T23:22:15.927Z [82/167] Building C object zephyr/soc/soc/nrf5340/CMakeFiles/soc__nordic.dir/validate_enabled_instances.c.obj
+2026-12-02T23:22:15.995Z [83/167] Building C object zephyr/soc/soc/nrf5340/CMakeFiles/soc__nordic.dir/nrf53/soc.c.obj
+2026-12-02T23:22:16.067Z [84/167] Building C object zephyr/soc/soc/nrf5340/CMakeFiles/soc__nordic.dir/nrf53/nrf53_cpunet_mgmt.c.obj
+2026-12-02T23:22:16.145Z [85/167] Building C object zephyr/soc/soc/nrf5340/CMakeFiles/soc__nordic.dir/common/reboot.c.obj
+2026-12-02T23:22:16.236Z [86/167] Building C object zephyr/soc/soc/nrf5340/CMakeFiles/soc__nordic.dir/common/gppi_init.c.obj
+2026-12-02T23:22:16.324Z [87/167] Building C object zephyr/soc/soc/nrf5340/CMakeFiles/soc__nordic.dir/common/gpiote_nrfx.c.obj
+2026-12-02T23:22:16.428Z [88/167] Building C object zephyr/drivers/clock_control/CMakeFiles/drivers__clock_control.dir/clock_control_nrf.c.obj
+2026-12-02T23:22:16.541Z [89/167] Building C object zephyr/drivers/console/CMakeFiles/drivers__console.dir/uart_console.c.obj
+2026-12-02T23:22:16.659Z [90/167] Building C object zephyr/drivers/gpio/CMakeFiles/drivers__gpio.dir/gpio_nrfx.c.obj
+2026-12-02T23:22:16.781Z [91/167] Building C object zephyr/drivers/pinctrl/CMakeFiles/drivers__pinctrl.dir/common.c.obj
+2026-12-02T23:22:16.905Z [92/167] Building C object zephyr/drivers/pinctrl/CMakeFiles/drivers__pinctrl.dir/pinctrl_nrf.c.obj
+2026-12-02T23:22:17.019Z [93/167] Building C object zephyr/drivers/timer/CMakeFiles/drivers__timer.dir/sys_clock_init.c.obj
+2026-12-02T23:22:17.135Z [94/167] Building C object zephyr/drivers/timer/CMakeFiles/drivers__timer.dir/nrf_rtc_timer.c.obj
+2026-12-02T23:22:17.258Z [95/167] Building C object modules/nrf/drivers/hw_cc3xx/CMakeFiles/..__nrf__drivers__hw_cc3xx.dir/hw_cc3xx.c.obj
+2026-12-02T23:22:17.383Z [96/167] Building C object modules/hal_nordic/modules/hal_nordic/nrfx/CMakeFiles/nrfx.dir/C_/ncs/v3.4.1/modules/hal/nordic/nrfx/bsp/stable/mdk/system_nrf5340_application.c.obj
+2026-12-02T23:22:17.504Z [97/167] Building C object modules/hal_nordic/modules/hal_nordic/nrfx/CMakeFiles/nrfx.dir/nrfx_glue.c.obj
+2026-12-02T23:22:17.632Z [98/167] Building C object modules/hal_nordic/modules/hal_nordic/nrfx/CMakeFiles/nrfx.dir/C_/ncs/v3.4.1/modules/hal/nordic/nrfx/helpers/nrfx_flag32_allocator.c.obj
+2026-12-02T23:22:17.747Z [99/167] Building C object modules/hal_nordic/modules/hal_nordic/nrfx/CMakeFiles/nrfx.dir/C_/ncs/v3.4.1/modules/hal/nordic/nrfx/helpers/nrfx_ram_ctrl.c.obj
+2026-12-02T23:22:17.867Z [100/167] Building C object modules/hal_nordic/modules/hal_nordic/nrfx/CMakeFiles/nrfx.dir/C_/ncs/v3.4.1/modules/hal/nordic/nrfx/helpers/nrfx_gppi_dppi.c.obj
+2026-12-02T23:22:17.993Z [101/167] Building C object modules/hal_nordic/modules/hal_nordic/nrfx/CMakeFiles/nrfx.dir/C_/ncs/v3.4.1/modules/hal/nordic/nrfx/drivers/src/nrfx_clock.c.obj
+2026-12-02T23:22:18.121Z [102/167] Building C object modules/hal_nordic/modules/hal_nordic/nrfx/CMakeFiles/nrfx.dir/C_/ncs/v3.4.1/modules/hal/nordic/nrfx/drivers/src/nrfx_clock_hfclk.c.obj
+2026-12-02T23:22:18.231Z [103/167] Building C object modules/hal_nordic/modules/hal_nordic/nrfx/CMakeFiles/nrfx.dir/C_/ncs/v3.4.1/modules/hal/nordic/nrfx/drivers/src/nrfx_clock_hfclkaudio.c.obj
+2026-12-02T23:22:18.330Z [104/167] Building C object modules/hal_nordic/modules/hal_nordic/nrfx/CMakeFiles/nrfx.dir/C_/ncs/v3.4.1/modules/hal/nordic/nrfx/drivers/src/nrfx_clock_hfclk192m.c.obj
+2026-12-02T23:22:18.419Z [105/167] Building C object modules/hal_nordic/modules/hal_nordic/nrfx/CMakeFiles/nrfx.dir/C_/ncs/v3.4.1/modules/hal/nordic/nrfx/drivers/src/nrfx_clock_lfclk.c.obj
+2026-12-02T23:22:18.498Z [106/167] Building C object modules/hal_nordic/modules/hal_nordic/nrfx/CMakeFiles/nrfx.dir/C_/ncs/v3.4.1/modules/hal/nordic/nrfx/drivers/src/nrfx_clock_xo.c.obj
+2026-12-02T23:22:18.572Z [107/167] Building C object modules/hal_nordic/modules/hal_nordic/nrfx/CMakeFiles/nrfx.dir/C_/ncs/v3.4.1/modules/hal/nordic/nrfx/drivers/src/nrfx_clock_xo24m.c.obj
+2026-12-02T23:22:18.652Z [108/167] Building C object modules/hal_nordic/modules/hal_nordic/nrfx/CMakeFiles/nrfx.dir/C_/ncs/v3.4.1/modules/hal/nordic/nrfx/drivers/src/nrfx_gpiote.c.obj
+2026-12-02T23:22:18.723Z [109/167] Building C object zephyr/kernel/CMakeFiles/kernel.dir/main_weak.c.obj
+2026-12-02T23:22:18.791Z [110/167] Building C object zephyr/kernel/CMakeFiles/kernel.dir/banner.c.obj
+2026-12-02T23:22:18.860Z [111/167] Building C object zephyr/kernel/CMakeFiles/kernel.dir/busy_wait.c.obj
+2026-12-02T23:22:18.927Z [112/167] Building C object zephyr/kernel/CMakeFiles/kernel.dir/device.c.obj
+2026-12-02T23:22:19.000Z [113/167] Building C object zephyr/kernel/CMakeFiles/kernel.dir/errno.c.obj
+2026-12-02T23:22:19.075Z [114/167] Building C object zephyr/kernel/CMakeFiles/kernel.dir/fatal.c.obj
+2026-12-02T23:22:19.117Z [115/167] Building C object zephyr/kernel/CMakeFiles/kernel.dir/init.c.obj
+2026-12-02T23:22:19.165Z [116/167] Building C object zephyr/kernel/CMakeFiles/kernel.dir/kheap.c.obj
+2026-12-02T23:22:19.242Z [117/167] Building C object zephyr/kernel/CMakeFiles/kernel.dir/mem_slab.c.obj
+2026-12-02T23:22:19.288Z [118/167] Building C object zephyr/kernel/CMakeFiles/kernel.dir/float.c.obj
+2026-12-02T23:22:19.336Z [119/167] Building C object zephyr/kernel/CMakeFiles/kernel.dir/version.c.obj
+2026-12-02T23:22:19.384Z [120/167] Building C object zephyr/kernel/CMakeFiles/kernel.dir/idle.c.obj
+2026-12-02T23:22:19.435Z [121/167] Building C object zephyr/kernel/CMakeFiles/kernel.dir/mailbox.c.obj
+2026-12-02T23:22:19.488Z [122/167] Building C object zephyr/kernel/CMakeFiles/kernel.dir/msg_q.c.obj
+2026-12-02T23:22:19.545Z [123/167] Building C object zephyr/kernel/CMakeFiles/kernel.dir/mutex.c.obj
+2026-12-02T23:22:19.599Z [124/167] Building C object zephyr/kernel/CMakeFiles/kernel.dir/queue.c.obj
+2026-12-02T23:22:19.652Z [125/167] Building C object zephyr/kernel/CMakeFiles/kernel.dir/sem.c.obj
+2026-12-02T23:22:19.701Z [126/167] Building C object zephyr/kernel/CMakeFiles/kernel.dir/stack.c.obj
+2026-12-02T23:22:19.760Z [127/167] Building C object zephyr/kernel/CMakeFiles/kernel.dir/system_work_q.c.obj
+2026-12-02T23:22:19.813Z [128/167] Building C object zephyr/kernel/CMakeFiles/kernel.dir/work.c.obj
+2026-12-02T23:22:19.865Z [129/167] Building C object zephyr/kernel/CMakeFiles/kernel.dir/condvar.c.obj
+2026-12-02T23:22:19.925Z [130/167] Building C object zephyr/kernel/CMakeFiles/kernel.dir/thread.c.obj
+2026-12-02T23:22:19.995Z [131/167] Building C object zephyr/kernel/CMakeFiles/kernel.dir/sched.c.obj
+2026-12-02T23:22:20.042Z [132/167] Building C object zephyr/kernel/CMakeFiles/kernel.dir/pipe.c.obj
+2026-12-02T23:22:20.103Z [133/167] Building C object zephyr/kernel/CMakeFiles/kernel.dir/timeslicing.c.obj
+2026-12-02T23:22:20.104Z [134/167] Building C object zephyr/kernel/CMakeFiles/kernel.dir/thread_monitor.c.obj
+2026-12-02T23:22:20.105Z [135/167] Building C object zephyr/kernel/CMakeFiles/kernel.dir/timeout.c.obj
+2026-12-02T23:22:20.106Z [136/167] Building C object zephyr/drivers/serial/CMakeFiles/drivers__serial.dir/uart_nrfx_uarte.c.obj
+2026-12-02T23:22:20.172Z [137/167] Building C object zephyr/kernel/CMakeFiles/kernel.dir/timer.c.obj
+2026-12-02T23:22:20.173Z [138/167] Building C object zephyr/kernel/CMakeFiles/kernel.dir/mempool.c.obj
+2026-12-02T23:22:20.173Z [139/167] Building C object zephyr/kernel/CMakeFiles/kernel.dir/dynamic_disabled.c.obj
+2026-12-02T23:22:20.248Z [140/167] Linking C static library app\libapp.a
+2026-12-02T23:22:20.248Z [141/167] Linking C static library zephyr\libzephyr.a
+2026-12-02T23:22:20.249Z [142/167] Building C object zephyr/CMakeFiles/zephyr_pre0.dir/misc/empty_file.c.obj
+2026-12-02T23:22:20.249Z [143/167] Linking C static library zephyr\arch\common\libarch__common.a
+2026-12-02T23:22:20.249Z [144/167] Linking C static library zephyr\arch\arch\arm\core\libarch__arm__core.a
+2026-12-02T23:22:20.249Z [145/167] Linking C static library zephyr\arch\arch\arm\core\cortex_m\libarch__arm__core__cortex_m.a
+2026-12-02T23:22:20.249Z [146/167] Linking C static library zephyr\arch\arch\arm\core\cortex_m\cmse\libarch__arm__core__cortex_m__cmse.a
+2026-12-02T23:22:20.249Z [147/167] Linking C static library zephyr\arch\arch\arm\core\mpu\libarch__arm__core__mpu.a
+2026-12-02T23:22:20.250Z [148/167] Linking C static library zephyr\lib\libc\picolibc\liblib__libc__picolibc.a
+2026-12-02T23:22:20.250Z [149/167] Linking C static library zephyr\lib\libc\common\liblib__libc__common.a
+2026-12-02T23:22:20.250Z [150/167] Linking C static library zephyr\lib\posix\c_lib_ext\liblib__posix__c_lib_ext.a
+2026-12-02T23:22:20.250Z [151/167] Linking C static library zephyr\soc\soc\nrf5340\libsoc__nordic.a
+2026-12-02T23:22:20.272Z [152/167] Linking C static library zephyr\drivers\clock_control\libdrivers__clock_control.a
+2026-12-02T23:22:20.311Z [153/167] Linking C static library zephyr\drivers\console\libdrivers__console.a
+2026-12-02T23:22:20.354Z [154/167] Linking C static library zephyr\drivers\gpio\libdrivers__gpio.a
+2026-12-02T23:22:20.409Z [155/167] Linking C static library zephyr\drivers\pinctrl\libdrivers__pinctrl.a
+2026-12-02T23:22:20.486Z [156/167] Linking C static library zephyr\drivers\timer\libdrivers__timer.a
+2026-12-02T23:22:20.534Z [157/167] Linking C static library modules\nrf\drivers\hw_cc3xx\lib..__nrf__drivers__hw_cc3xx.a
+2026-12-02T23:22:20.598Z [158/167] Linking C static library zephyr\drivers\serial\libdrivers__serial.a
+2026-12-02T23:22:20.614Z [159/167] Linking C static library modules\hal_nordic\modules\hal_nordic\nrfx\libnrfx.a
+2026-12-02T23:22:20.814Z [160/167] Linking C static library zephyr\kernel\libkernel.a
+2026-12-02T23:22:21.452Z [161/167] Linking C executable zephyr\zephyr_pre0.elf; Logical command for additional byproducts on target: zephyr_pre0
+2026-12-02T23:22:21.963Z [162/167] Generating linker.cmd
+2026-12-02T23:22:22.241Z [163/167] Generating isr_tables.c, isr_tables_vt.ld, isr_tables_swi.ld
+2026-12-02T23:22:22.416Z [164/167] Building C object zephyr/CMakeFiles/zephyr_final.dir/misc/empty_file.c.obj
+2026-12-02T23:22:23.582Z [165/167] Building C object zephyr/CMakeFiles/zephyr_final.dir/isr_tables.c.obj
+2026-12-02T23:22:25.017Z [166/167] Linking C executable zephyr\zephyr.elf
+2026-12-02T23:22:25.018Z Memory region         Used Size  Region Size  %age Used
+2026-12-02T23:22:25.018Z            FLASH:       29476 B         1 MB      2.81%
+2026-12-02T23:22:25.018Z              RAM:        6528 B       448 KB      1.42%
+2026-12-02T23:22:25.018Z         IDT_LIST:           0 B        32 KB      0.00%
+2026-12-02T23:22:25.018Z Generating files from C:/Users/cherry/Desktop/RTOS-Learning/RTOS_Projects/5_e1/build/5_e1/zephyr/zephyr.elf for board: nrf5340dk/nrf5340/cpuapp
+2026-12-02T23:22:25.199Z [2/3] No install step for '5_e1'
+2026-12-02T23:22:25.524Z [3/3] Completed '5_e1'
+r/misc/empty_file.c.obj
+2026-12-02T23:16:04.012Z [140/174] Linking C static library zephyr\arch\common\libarch__common.a
+2026-12-02T23:16:04.075Z [141/174] Linking C static library zephyr\arch\arch\arm\core\libarch__arm__core.a
+2026-12-02T23:16:04.075Z [142/174] Linking C static library zephyr\arch\arch\arm\core\cortex_m\libarch__arm__core__cortex_m.a
+2026-12-02T23:16:04.075Z [143/174] Linking C static library zephyr\arch\arch\arm\core\cortex_m\cmse\libarch__arm__core__cortex_m__cmse.a
+2026-12-02T23:16:04.075Z [144/174] Linking C static library zephyr\arch\arch\arm\core\mpu\libarch__arm__core__mpu.a
+2026-12-02T23:16:04.075Z [145/174] Linking C static library zephyr\lib\libc\picolibc\liblib__libc__picolibc.a
+2026-12-02T23:16:04.075Z [146/174] Linking C static library zephyr\lib\libc\common\liblib__libc__common.a
+2026-12-02T23:16:04.076Z [147/174] Linking C static library zephyr\lib\posix\c_lib_ext\liblib__posix__c_lib_ext.a
+2026-12-02T23:16:04.077Z [148/174] Building C object zephyr/kernel/CMakeFiles/kernel.dir/work.c.obj
+2026-12-02T23:16:04.078Z [149/174] Building C object zephyr/kernel/CMakeFiles/kernel.dir/thread.c.obj
+2026-12-02T23:16:04.079Z [150/174] Building C object zephyr/drivers/serial/CMakeFiles/drivers__serial.dir/uart_nrfx_uarte.c.obj
+2026-12-02T23:16:04.133Z [151/174] Building C object zephyr/kernel/CMakeFiles/kernel.dir/pipe.c.obj
+2026-12-02T23:16:04.134Z [152/174] Building C object zephyr/kernel/CMakeFiles/kernel.dir/thread_monitor.c.obj
+2026-12-02T23:16:04.135Z [153/174] Building C object zephyr/kernel/CMakeFiles/kernel.dir/timeslicing.c.obj
+2026-12-02T23:16:04.137Z [154/174] Building C object zephyr/kernel/CMakeFiles/kernel.dir/sched.c.obj
+2026-12-02T23:16:04.138Z [155/174] Building C object zephyr/kernel/CMakeFiles/kernel.dir/timeout.c.obj
+2026-12-02T23:16:04.154Z [156/174] Linking C static library zephyr\soc\soc\nrf5340\libsoc__nordic.a
+2026-12-02T23:16:04.160Z [157/174] Building C object zephyr/kernel/CMakeFiles/kernel.dir/timer.c.obj
+2026-12-02T23:16:04.199Z [158/174] Building C object zephyr/kernel/CMakeFiles/kernel.dir/mempool.c.obj
+2026-12-02T23:16:04.203Z [159/174] Linking C static library zephyr\drivers\clock_control\libdrivers__clock_control.a
+2026-12-02T23:16:04.239Z [160/174] Building C object zephyr/kernel/CMakeFiles/kernel.dir/dynamic_disabled.c.obj
+2026-12-02T23:16:04.313Z [161/174] Linking C static library zephyr\drivers\console\libdrivers__console.a
+2026-12-02T23:16:04.331Z [162/174] Linking C static library zephyr\drivers\gpio\libdrivers__gpio.a
+2026-12-02T23:16:04.407Z [163/174] Linking C static library zephyr\drivers\pinctrl\libdrivers__pinctrl.a
+2026-12-02T23:16:04.452Z [164/174] Linking C static library zephyr\drivers\timer\libdrivers__timer.a
+2026-12-02T23:16:04.503Z [165/174] Linking C static library modules\nrf\drivers\hw_cc3xx\lib..__nrf__drivers__hw_cc3xx.a
+2026-12-02T23:16:04.595Z [166/174] Linking C static library zephyr\drivers\serial\libdrivers__serial.a
+2026-12-02T23:16:04.626Z [167/174] Linking C static library modules\hal_nordic\modules\hal_nordic\nrfx\libnrfx.a
+2026-12-02T23:16:04.893Z [168/174] Linking C static library zephyr\kernel\libkernel.a
+2026-12-02T23:16:05.505Z [169/174] Linking C executable zephyr\zephyr_pre0.elf; Logical command for additional byproducts on target: zephyr_pre0
+2026-12-02T23:16:06.016Z [170/174] Generating linker.cmd
+2026-12-02T23:16:06.384Z [171/174] Generating isr_tables.c, isr_tables_vt.ld, isr_tables_swi.ld
+2026-12-02T23:16:06.588Z [172/174] Building C object zephyr/CMakeFiles/zephyr_final.dir/misc/empty_file.c.obj
+2026-12-02T23:16:07.619Z [173/174] Building C object zephyr/CMakeFiles/zephyr_final.dir/isr_tables.c.obj
+2026-12-02T23:16:09.075Z [174/174] Linking C executable zephyr\zephyr.elf
+2026-12-02T23:16:09.076Z Memory region         Used Size  Region Size  %age Used
+2026-12-02T23:16:09.076Z            FLASH:       25056 B         1 MB      2.39%
+2026-12-02T23:16:09.076Z              RAM:        6192 B       448 KB      1.35%
+2026-12-02T23:16:09.076Z         IDT_LIST:           0 B        32 KB      0.00%
+2026-12-02T23:16:09.076Z Generating files from C:/Users/cherry/Desktop/RTOS-Learning/RTOS_Projects/5_e1/build/5_e1/zephyr/zephyr.elf for board: nrf5340dk/nrf5340/cpuapp
+2026-12-02T23:16:09.291Z [7/8] No install step for '5_e1'
+2026-12-02T23:16:09.649Z [8/8] Completed '5_e1'
